@@ -166,7 +166,7 @@ class _GamePageState extends State<GamePage> {
     const SizedBox(height: 14),
     AspectRatio(aspectRatio: 1, child: GridView.builder(physics: const NeverScrollableScrollPhysics(), itemCount: 9, gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3, crossAxisSpacing: 7, mainAxisSpacing: 7), itemBuilder: (_, i) {
       final v = slide[i];
-      return InkWell(onTap: () => _moveSlide(i), borderRadius: BorderRadius.circular(16), child: Container(decoration: BoxDecoration(color: v == 0 ? Theme.of(context).colorScheme.surfaceContainerHighest : Theme.of(context).colorScheme.primaryContainer, borderRadius: BorderRadius.circular(16)), child: Center(child: Text(v == 0 ? '' : '$v', style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold, color: Theme.of(context).colorScheme.onPrimaryContainer))));
+      return InkWell(onTap: () => _moveSlide(i), borderRadius: BorderRadius.circular(16), child: Container(decoration: BoxDecoration(color: v == 0 ? Theme.of(context).colorScheme.surfaceContainerHighest : Theme.of(context).colorScheme.primaryContainer, borderRadius: BorderRadius.circular(16)), child: Center(child: Text(v == 0 ? '' : '$v', style: TextStyle(fontSize: 30, fontWeight: FontWeight.bold, color: Theme.of(context).colorScheme.onPrimaryContainer)))));
     })),
   ]);
   void _moveSlide(int i) {
@@ -181,7 +181,7 @@ class _GamePageState extends State<GamePage> {
     const SizedBox(height: 14),
     AspectRatio(aspectRatio: 1, child: GridView.builder(physics: const NeverScrollableScrollPhysics(), itemCount: 9, gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 3, crossAxisSpacing: 5, mainAxisSpacing: 5), itemBuilder: (_, i) {
       final v = jigsaw[i];
-      return InkWell(onTap: () => _selectJigsaw(i), child: Container(decoration: BoxDecoration(color: selected == i ? Colors.amber : Colors.primaries[v % Colors.primaries.length].withOpacity(.8), borderRadius: BorderRadius.circular(12)), child: Center(child: Text('${v + 1}', style: const TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: Colors.white))));
+      return InkWell(onTap: () => _selectJigsaw(i), child: Container(decoration: BoxDecoration(color: selected == i ? Colors.amber : Colors.primaries[v % Colors.primaries.length].withOpacity(.8), borderRadius: BorderRadius.circular(12)), child: Center(child: Text('${v + 1}', style: const TextStyle(fontSize: 28, fontWeight: FontWeight.bold, color: Colors.white)))));
     })),
   ]);
   void _selectJigsaw(int i) {
